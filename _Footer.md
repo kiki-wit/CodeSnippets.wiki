@@ -1,1 +1,1 @@
-[Blog](https://kiki-wit.github.io/)  |  [Notion](url)  |  [Wiki](url) 
+[Blog](https://kiki-wit.github.io/)  |  [Notion](url)  |  [Wiki](https://github.com/kiki-wit/CodeSnippets/wiki) 
